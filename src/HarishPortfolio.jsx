@@ -5,12 +5,10 @@ const NAV_LINKS = ["Home", "About", "Projects", "Contact"];
 const SKILLS = {
   Programming: ["Java", "JavaScript", "HTML", "CSS"],
   Frameworks: [
-    "React.js v18",
     "Spring Boot 3",
     "Spring Security",
     "Spring Data JPA",
     "Hibernate",
-    "Node.js",
   ],
   "Security & Auth": [
     "JWT Authentication",
